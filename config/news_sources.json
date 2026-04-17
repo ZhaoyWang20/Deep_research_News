@@ -1,0 +1,175 @@
+{
+  "version": 5,
+  "updatedAt": "2026-03-23T18:56:00+08:00",
+  "notes": "固定来源新闻抓取清单。优先抓公开 RSS / JSON API / 网页；自动获取不稳或被拦截的，改走 Chrome + MCP。微博已切换为 mcp-browser，不再走匿名 visitor wall。",
+  "sources": {
+    "white_house": [
+      {
+        "name": "White House Briefing Room",
+        "type": "web",
+        "url": "https://www.whitehouse.gov/briefing-room/"
+      }
+    ],
+    "trump_related": [
+      {
+        "name": "AP News Politics",
+        "type": "web",
+        "url": "https://apnews.com/politics"
+      },
+      {
+        "name": "BBC World",
+        "type": "rss",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+      },
+      {
+        "name": "NPR News",
+        "type": "rss",
+        "url": "https://feeds.npr.org/1001/rss.xml"
+      },
+      {
+        "name": "Politico Politics RSS",
+        "type": "rss",
+        "url": "https://rss.politico.com/politics-news.xml"
+      }
+    ],
+    "china_official": [
+      {
+        "id": "sina_roll",
+        "name": "新浪滚动新闻",
+        "kind": "json-api",
+        "type": "json-api",
+        "url": "https://feed.mix.sina.com.cn/api/roll/get?pageid=153&lid=2510&num=15&page=1"
+      },
+      {
+        "id": "xinhua",
+        "name": "新华社",
+        "type": "web",
+        "url": "https://www.news.cn/"
+      }
+    ],
+    "east_asia_uk_media": [
+      {
+        "name": "Japan Times",
+        "type": "rss",
+        "url": "https://www.japantimes.co.jp/feed/topstories/"
+      },
+      {
+        "name": "Nikkei Asia",
+        "type": "rss",
+        "url": "https://asia.nikkei.com/rss/feed/nar"
+      },
+      {
+        "name": "Yonhap",
+        "type": "rss",
+        "url": "https://en.yna.co.kr/RSS/news.xml"
+      },
+      {
+        "name": "Sky News World",
+        "type": "rss",
+        "url": "https://feeds.skynews.com/feeds/rss/world.xml"
+      },
+      {
+        "name": "BBC World Extra",
+        "type": "rss",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+      },
+      {
+        "name": "Guardian World Extra",
+        "type": "rss",
+        "url": "https://www.theguardian.com/world/rss"
+      }
+    ],
+    "weibo": [
+      {
+        "id": "weibo_hot",
+        "name": "Weibo Hot Search",
+        "kind": "mcp-browser",
+        "type": "web",
+        "url": "https://weibo.com/hot/search"
+      }
+    ],
+    "china_macro": [
+      {
+        "name": "财联社电报",
+        "type": "web",
+        "url": "https://www.cls.cn/telegraph"
+      },
+      {
+        "name": "36Kr 热榜",
+        "type": "web",
+        "url": "https://36kr.com/hot-list/catalog/2"
+      },
+      {
+        "name": "澎湃新闻",
+        "kind": "mcp-browser",
+        "type": "web",
+        "url": "https://www.thepaper.cn/channel_25950"
+      },
+      {
+        "name": "界面新闻",
+        "type": "web",
+        "url": "https://www.jiemian.com/"
+      }
+    ],
+    "tech_economy": [
+      {
+        "name": "Hacker News Front Page",
+        "type": "rss",
+        "url": "https://hnrss.org/frontpage"
+      },
+      {
+        "name": "Techmeme",
+        "type": "web",
+        "url": "https://www.techmeme.com/"
+      }
+    ]
+  },
+  "filters": {
+    "excludeKeywords": [
+      "明星",
+      "绯闻",
+      "恋情",
+      "演唱会",
+      "饭圈",
+      "八卦",
+      "影视剧",
+      "票房",
+      "粉丝",
+      "男团",
+      "女团",
+      "cp",
+      "塌房"
+    ],
+    "preferKeywords": [
+      "特朗普",
+      "Trump",
+      "White House",
+      "白宫",
+      "关税",
+      "制裁",
+      "外交",
+      "选举",
+      "国会",
+      "央行",
+      "利率",
+      "经济",
+      "通胀",
+      "科技",
+      "AI",
+      "安全",
+      "战争",
+      "政策",
+      "半导体",
+      "新华社",
+      "日本",
+      "韩国",
+      "英国",
+      "Nikkei",
+      "Yonhap",
+      "BBC",
+      "Guardian",
+      "Sky News",
+      "微博"
+    ]
+  }
+}

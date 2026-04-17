@@ -1,0 +1,17 @@
+{
+  "stage_1_fact_skeleton": {
+    "provider": "linying_pro_writer",
+    "fallback": "manual_only",
+    "retry": 1
+  },
+  "stage_2_write_package": {
+    "provider": "default_model",
+    "fallback": null,
+    "retry": 0
+  },
+  "stage_3_plot_script": {
+    "provider": "linying_pro_writer",
+    "fallback": "manual_only",
+    "retry": 1
+  }
+}

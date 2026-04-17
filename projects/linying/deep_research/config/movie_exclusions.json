@@ -1,0 +1,13 @@
+{
+  "schema": "linying.deep_research.movie_exclusions.v1",
+  "notes": "Exclude movies already completed, actively in production, or explicitly blocked from re-recommendation.",
+  "exclude": [
+    {
+      "movie_title_cn": "疯狂动物城",
+      "movie_title_en": "Zootopia",
+      "movie_code": "zootopia",
+      "status": "completed",
+      "reason": "已完成并转入排除列表，不再作为默认动画主推目标"
+    }
+  ]
+}
