@@ -15,6 +15,7 @@
 3. 再按你的任务选择实现入口
 
 也可以直接看根目录的 `START_HERE.md`。
+如果你是要把这套研报流交给 OpenClaw/Feishu 里的另一个 AI，直接看根目录的 `OPENCLAW_FEISHU_START_PROMPT.md`。
 
 ## 这几个目录分别是什么
 
@@ -105,6 +106,7 @@ node skills/linying_news_fetcher/scripts/news_fetcher.js data/hotspot_news/lates
 .
 ├── README.md
 ├── START_HERE.md
+├── OPENCLAW_FEISHU_START_PROMPT.md
 ├── .env.example
 ├── config/
 │   └── news_sources.json
@@ -228,3 +230,4 @@ node scripts/linying_workflow/workflow_master.js --user-intent "就霍尔木兹�
 
 - 为了公开发布，仓库里的脚本已经去掉本机绝对路径、硬编码密钥和固定 Feishu 目标。
 - 如果你准备把这个仓库当作“可直接上线的完整生产环境”，还需要补齐外部投递环境、浏览器登录态、运行时状态文件和创作流对接仓库。
+- 如果你要在 OpenClaw/Feishu 当前会话里把这套研报流交接给另一个 AI，优先复用 `OPENCLAW_FEISHU_START_PROMPT.md` 里的现成 prompt，而不是临时口述。

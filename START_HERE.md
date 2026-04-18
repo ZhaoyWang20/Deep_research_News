@@ -8,6 +8,10 @@
 2. `workflows/linying-deep-research/WORKFLOW.md`
 3. `README.md`
 
+如果你是在 OpenClaw/Feishu 里把这个仓库交给另一个 AI 执行，直接再读：
+
+4. `OPENCLAW_FEISHU_START_PROMPT.md`
+
 ## 为什么要按这个顺序
 
 - `workflows/linying-research-flow/WORKFLOW.md` 定义顶层边界：研报流是什么、做到哪里停、和创作流怎么分家
